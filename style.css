@@ -1,0 +1,158 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Corpo geral */
+body {
+  font-family: system-ui, sans-serif;
+  background-color: white; /* fundo branco total */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+  min-height: 100vh;
+}
+
+/* Container principal */
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 0; /* sem sombra ou borda */
+  box-shadow: none;
+  width: 100%;
+  max-width: 600px;
+  border: 1px solid #e2e8f0; /* como se fosse uma borda da folha */
+  border-top: none;
+  border-bottom: none;
+}
+
+/* Título */
+h1 {
+  text-align: center;
+  color: #1e3a8a;
+  margin-bottom: 20px;
+}
+
+/* Grupo de input e botão */
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-group input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.input-group button {
+  padding: 10px 16px;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.input-group button:hover {
+  background-color: #2563eb;
+}
+
+/* Lista de tarefas */
+#taskList {
+  list-style: none;
+}
+
+
+/* Botões */
+.task-item button {
+  margin-left: 10px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.done-btn {
+  background-color: #10b981;
+  color: white;
+}
+
+.done-btn:hover {
+  background-color: #059669;
+}
+
+.edit-btn {
+  background-color: #60a5fa;
+  color: white;
+}
+
+.edit-btn:hover {
+  background-color: #3b82f6;
+}
+
+.delete-btn {
+  background-color: #ef4444;
+  color: white;
+}
+
+.delete-btn:hover {
+  background-color: #dc2626;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid #e2e8f0; /* linha entre as tarefas */
+}
+
+
+.task-checkbox {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: #3b82f6; /* azul */
+}
+
+.task-text {
+  flex: 1;
+  font-size: 16px;
+  cursor: pointer;
+  color: #0f172a;
+}
+
+.highlighted {
+  background-color: yellow;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.edit-input {
+  flex: 1;
+  font-size: 16px;
+  padding: 6px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  outline: none;
+}
+
+.delete-btn {
+  background-color: #ef4444;
+  color: white;
+  margin-left: auto;
+}
+
+.delete-btn:hover {
+  background-color: #dc2626;
+}
